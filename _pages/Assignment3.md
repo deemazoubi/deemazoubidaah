@@ -3,8 +3,8 @@ permalink: /Assignment-3/
 title: "Assignment-3"
 ---
 
-		  Assignment 3: Visual AI & Culture 
-	  Group name: Deema Al Zoubi & Jane Muendo
+		       Assignment 3: Visual AI & Culture 
+	       Group work: Deema Al Zoubi & Jane Muendo
 
 Introduction to our corpus
 
