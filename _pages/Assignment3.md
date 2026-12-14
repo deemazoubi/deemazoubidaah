@@ -6,7 +6,7 @@ title: "Assignment-3"
 		       Assignment 3: Visual AI & Culture 
 	       Group work: Deema Al Zoubi & Jane Muendo
 
-Introduction to our corpus
+## Introduction to our corpus
 
 Our image corpus exploration revealed several limitations in how AI models interpret food images, particularly when asked to identify cultural and geographical origins. We began with a trial of 25 images, representing five images from each continent. One result that stood out was that the model correctly identified zero out of five images from both Africa and Asia. Although this was too small a sample to draw definitive conclusions, it made us question whether broad geographical categories were suitable for the experiment. We therefore expanded our original classification system into ten more specific geographical regions for the final corpus.
 
@@ -22,7 +22,7 @@ Image 1: confusion matrix of the trial 25 images
 
 For Version 2, we used 150 images, with 15 images assigned to each of the ten regions. We deliberately included both internationally recognizable dishes and more specific foods that we were less familiar with. During the collection process, we manually chose every image of each category using the food name as the search name. We discovered dishes we had never encountered before and noticed that some foods from geographically distant regions looked remarkably similar. This made us consider how difficult it might be for a model to distinguish cultural origins using an image alone.
 
-How well did the algorithms predict our categories?
+## How well did the algorithms predict our categories?
 
 The results from Orange's confusion matrix showed that geographical classification remained challenging, even after we expanded the number of categories. Out of 150 images, only 24 were correctly classified, giving an overall accuracy of 16%. Since each of our ten categories contained 15 images, the results also allowed us to compare performance across equally sized groups.
 <figure>
@@ -48,7 +48,7 @@ Southern Africa had the highest number of correct predictions, with 4 out of 15 
 Interestingly, this differed from our initial trial, where both Africa and Asia had zero correct predictions out of five. In the final experiment, Southern Africa had the highest accuracy, while East Africa and East and Southeast Asia remained among the least accurately classified categories. This suggests that the model's performance varied between regions within the same continent, potentially depending on the particular dishes included.
 These results suggest that the model struggled to distinguish geographical origins consistently. However, we do not interpret the results as evidence that the model cannot recognize food. Rather, they suggest that recognizing the visual characteristics of a dish is different from identifying its cultural or geographical background.
 
-What can we learn from the misclassifications?
+## What can we learn from the misclassifications?
 
 Some of the most interesting results appeared outside the confusion matrix, where images were assigned to the wrong geographical categories. For example, five images from Latin America and the Caribbean were predicted as North American. Four East African images were classified as East and Southeast Asian, while another three were classified as South Asian. Similarly, four Southern African images were predicted as West and Central African.
 The confusion between East Africa and Asian regions was most interesting to us. Most of the East African images that were incorrectly classified were assigned to either East and Southeast Asia or South Asia. We considered whether this could be related to shared ingredients, such as rice, vegetables and meat, as well as similar food presentations. East African pilau or bariis and South Asian biryani use the same basmati rice, caramelized onions, and warm spice color palette. It is possible that most some distinctions between these cuisines depend on preparation methods, cultural traditions and taste as well spices and sauces that are different  rather than visual characteristics that can easily be identified in a photograph.
@@ -128,7 +128,7 @@ DV Explorer produced a different set of challenges. Its generated captions frequ
 </figure>
 Images 7-11: image captions generated from dv explorer of version 1 
 
-What would we teach our own algorithm?
+## What would we teach our own algorithm?
 
 If we could train our own algorithm, our main goal would be to teach it to recognize food in relation to its cultural origins rather than relying exclusively on visual appearance. At a basic level, we would want it to identify colours, textures, shapes, ingredients and broad food types. These features could help it organize images more consistently and produce more interpretable groupings.
 However, if we could develop a more advanced model, we would want it to distinguish between cultural food traditions. This would require more than visual information. We would want the model to consider ingredients, preparation methods, traditional names, geographical origins and cultural context. For example, recognizing dumplings should involve more than identifying their general shape. The model should ideally understand that similar-looking dishes can belong to different culinary traditions.This connects to Arnold and Tilton's discussion in Distant Viewing, especially their emphasis on annotation and labeling. Before images can be computationally analyzed, they must be translated into structured labels that reflect the questions researchers want to investigate. However, these labels cannot capture every meaning contained in an image. This was relevant to our project because our decision to label images by geographical region shaped what the model was being asked to predict. A food photograph contains many possible features, but our classification system prioritized geographical identity. Because "West & Central Africa" or "Mediterranean & Southern Europe" are geopolitical and cultural categories rather than uniform visual categories, a single region contains wildly different-looking foods (e.g., soups, flatbreads, grilled meats, and pastries), forcing the algorithm to guess across overlapping visual features. The model's difficulty with this task made us recognize that labels are not neutral or self-evident: they represent human decisions about how images should be interpreted.
