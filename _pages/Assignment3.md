@@ -3,8 +3,8 @@ permalink: /Assignment-3/
 title: "Assignment-3"
 ---
 
-					Assignment 3: Visual AI & Culture 
-				Group name: Deema Al Zoubi & Jane Muendo
+		Assignment 3: Visual AI & Culture 
+	Group name: Deema Al Zoubi & Jane Muendo
 
 Introduction to our corpus
 
@@ -25,6 +25,22 @@ For Version 2, we used 150 images, with 15 images assigned to each of the ten re
 How well did the algorithms predict our categories?
 
 The results from Orange's confusion matrix showed that geographical classification remained challenging, even after we expanded the number of categories. Out of 150 images, only 24 were correctly classified, giving an overall accuracy of 16%. Since each of our ten categories contained 15 images, the results also allowed us to compare performance across equally sized groups.
+<figure>
+  <img
+    src="{{ '/assets/images/image-2.png' | relative_url }}"
+    alt="image 1"
+    style="max-width: 100%; height: auto;">
+
+  <figcaption>image 1</figcaption>
+</figure>
+<figure>
+  <img
+    src="{{ '/assets/images/image-3.png' | relative_url }}"
+    alt="image 1"
+    style="max-width: 100%; height: auto;">
+
+  <figcaption>image 1</figcaption>
+</figure>
 
 Image 2 and 3: confusion matrix of the 150 image corpus (categorized)
 
@@ -37,16 +53,79 @@ What can we learn from the misclassifications?
 Some of the most interesting results appeared outside the confusion matrix, where images were assigned to the wrong geographical categories. For example, five images from Latin America and the Caribbean were predicted as North American. Four East African images were classified as East and Southeast Asian, while another three were classified as South Asian. Similarly, four Southern African images were predicted as West and Central African.
 The confusion between East Africa and Asian regions was most interesting to us. Most of the East African images that were incorrectly classified were assigned to either East and Southeast Asia or South Asia. We considered whether this could be related to shared ingredients, such as rice, vegetables and meat, as well as similar food presentations. East African pilau or bariis and South Asian biryani use the same basmati rice, caramelized onions, and warm spice color palette. It is possible that most some distinctions between these cuisines depend on preparation methods, cultural traditions and taste as well spices and sauces that are different  rather than visual characteristics that can easily be identified in a photograph.
 Our exploration of the uncategorized images in Version 1 also raised questions. We placed all 150 images in one folder and explored their visual groupings through Orange's image visualization and clustering tools. However, we could not identify a clear or consistent pattern explaining why certain images were grouped together. The groupings did not appear to follow an obvious pattern based on colour or shape, and we were unable to determine which visual characteristics the algorithm was prioritizing. Although the visualization showed how the algorithm organized the images, interpreting the reasoning behind those groupings remained difficult.
+<figure>
+  <img
+    src="{{ '/assets/images/image-4.png' | relative_url }}"
+    alt="image 1"
+    style="max-width: 100%; height: auto;">
+
+  <figcaption>image 1</figcaption>
+</figure>
 
 Image 4: image grid of version 1 image corpus (uncategorized) 
 
 We also found it surprising that the model struggled with certain recognizable food characteristics. For example, we expected images of dumplings to be grouped together because of their similar appearance, but they did not cluster as we anticipated. We also expected features such as chopsticks to provide a recognizable visual clue to East Asian food. Similarly, the DVE Captions model appeared more capable of identifying fried fish than fish stew, sometimes describing the latter as meat. These examples suggested that the model could recognize some general visual features without necessarily identifying the specific dish or its cultural background.
 We observed different results when exploring the corpus through 2D CLIP and DV Explorer. In 2D CLIP, images appeared to be grouped according to their shapes and visual structures. For example, rolled or cylindrical foods, such as tacos, appeared to be associated together, while round foods such as pies appeared to be associated with pizza. A rolled Ethiopian injera and a hot dog share the same cylindrical geometry on a white plate, while South African Bunny Chow shares the blocky, layered profile of a slice of cake. Without cultural context, the neural network treats geometric similarity as identical in meaning. This suggested that visual resemblance, particularly shape, played a noticeable role in the groupings, even when the foods had different ingredients or cultural origins.
+<figure>
+  <img
+    src="{{ '/assets/images/image-5.png' | relative_url }}"
+    alt="image 1"
+    style="max-width: 100%; height: auto;">
+
+  <figcaption>image 1</figcaption>
+</figure>
+<figure>
+  <img
+    src="{{ '/assets/images/image-6.png' | relative_url }}"
+    alt="image 1"
+    style="max-width: 100%; height: auto;">
+
+  <figcaption>image 1</figcaption>
+</figure>
 
 Image 5 and 6 : image classification from 2d clip of version 1
 
 DV Explorer produced a different set of challenges. Its generated captions frequently mentioned cutlery, especially spoons and forks even if they were not present, rather than identifying the actual dishes. Weirdly, chopsticks were never mentioned even with them being present on the dish. We also noticed that foods with green elements were often described as broccoli, even when they were not broccoli. The captions sometimes focused on generic details of food photography instead of specific ingredients or cultural characteristics. Anything yellow and white was usually recognized as eggs, while food that is rolled or looks cylindrical, was usually mistaken for hotdogs. Bananas were interestingly recognized, but not the food around it. This made us question whether the model was recognizing the actual food or relying on familiar visual patterns commonly associated with food photographs. The captions generated by DV Explorer (such as calling leafy greens "broccoli," calling fufu and stew "a piece of cake," or hallucinating "a fork and a knife") could be a reflection of dataset bias in vision-language models.
+<figure>
+  <img
+    src="{{ '/assets/images/image-7.png' | relative_url }}"
+    alt="image 1"
+    style="max-width: 100%; height: auto;">
 
+  <figcaption>image 1</figcaption>
+</figure>
+<figure>
+  <img
+    src="{{ '/assets/images/image-8.png' | relative_url }}"
+    alt="image 1"
+    style="max-width: 100%; height: auto;">
+
+  <figcaption>image 1</figcaption>
+</figure>
+<figure>
+  <img
+    src="{{ '/assets/images/image-9.png' | relative_url }}"
+    alt="image 1"
+    style="max-width: 100%; height: auto;">
+
+  <figcaption>image 1</figcaption>
+</figure>
+<figure>
+  <img
+    src="{{ '/assets/images/image-10.png' | relative_url }}"
+    alt="image 1"
+    style="max-width: 100%; height: auto;">
+
+  <figcaption>image 1</figcaption>
+</figure>
+<figure>
+  <img
+    src="{{ '/assets/images/image-11.png' | relative_url }}"
+    alt="image 1"
+    style="max-width: 100%; height: auto;">
+
+  <figcaption>image 1</figcaption>
+</figure>
 Images 7-11: image captions generated from dv explorer of version 1 
 
 What would we teach our own algorithm?
