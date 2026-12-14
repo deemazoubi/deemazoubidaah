@@ -31,7 +31,7 @@ The results from Orange's confusion matrix showed that geographical classificati
     alt="image 1"
     style="max-width: 100%; height: auto;">
 
-  <figcaption>image 1</figcaption>
+  <figcaption>image 2</figcaption>
 </figure>
 <figure>
   <img
@@ -39,7 +39,7 @@ The results from Orange's confusion matrix showed that geographical classificati
     alt="image 1"
     style="max-width: 100%; height: auto;">
 
-  <figcaption>image 1</figcaption>
+  <figcaption>image 3</figcaption>
 </figure>
 
 Image 2 and 3: confusion matrix of the 150 image corpus (categorized)
@@ -59,7 +59,7 @@ Our exploration of the uncategorized images in Version 1 also raised questions. 
     alt="image 1"
     style="max-width: 100%; height: auto;">
 
-  <figcaption>image 1</figcaption>
+  <figcaption>image 4</figcaption>
 </figure>
 
 Image 4: image grid of version 1 image corpus (uncategorized) 
@@ -72,7 +72,7 @@ We observed different results when exploring the corpus through 2D CLIP and DV E
     alt="image 1"
     style="max-width: 100%; height: auto;">
 
-  <figcaption>image 1</figcaption>
+  <figcaption>image 5</figcaption>
 </figure>
 <figure>
   <img
@@ -80,7 +80,7 @@ We observed different results when exploring the corpus through 2D CLIP and DV E
     alt="image 1"
     style="max-width: 100%; height: auto;">
 
-  <figcaption>image 1</figcaption>
+  <figcaption>image 6</figcaption>
 </figure>
 
 Image 5 and 6 : image classification from 2d clip of version 1
@@ -92,7 +92,7 @@ DV Explorer produced a different set of challenges. Its generated captions frequ
     alt="image 1"
     style="max-width: 100%; height: auto;">
 
-  <figcaption>image 1</figcaption>
+  <figcaption>image 7</figcaption>
 </figure>
 <figure>
   <img
@@ -100,7 +100,7 @@ DV Explorer produced a different set of challenges. Its generated captions frequ
     alt="image 1"
     style="max-width: 100%; height: auto;">
 
-  <figcaption>image 1</figcaption>
+  <figcaption>image 8</figcaption>
 </figure>
 <figure>
   <img
@@ -108,7 +108,7 @@ DV Explorer produced a different set of challenges. Its generated captions frequ
     alt="image 1"
     style="max-width: 100%; height: auto;">
 
-  <figcaption>image 1</figcaption>
+  <figcaption>image 9</figcaption>
 </figure>
 <figure>
   <img
@@ -116,7 +116,7 @@ DV Explorer produced a different set of challenges. Its generated captions frequ
     alt="image 1"
     style="max-width: 100%; height: auto;">
 
-  <figcaption>image 1</figcaption>
+  <figcaption>image 10</figcaption>
 </figure>
 <figure>
   <img
@@ -124,7 +124,7 @@ DV Explorer produced a different set of challenges. Its generated captions frequ
     alt="image 1"
     style="max-width: 100%; height: auto;">
 
-  <figcaption>image 1</figcaption>
+  <figcaption>image 11</figcaption>
 </figure>
 Images 7-11: image captions generated from dv explorer of version 1 
 
